@@ -16,8 +16,20 @@ namespace adventure_game
         public Form1()
         {
             InitializeComponent();
+            label1.Parent = pictureBox1;
+            label1.BackColor = Color.Transparent;
 
-            
+            label2.Parent = pictureBox1;
+            label2.BackColor = Color.Transparent;
+
+            outputLabel.Parent = pictureBox1;
+            outputLabel.BackColor = Color.Transparent;
+
+            questionLabel.Parent = pictureBox1;
+            questionLabel.BackColor = Color.Transparent;
+
+
+
         }
 
         private void button3_Click(object sender, EventArgs e)
@@ -37,6 +49,7 @@ namespace adventure_game
 
         private void northButton_Click(object sender, EventArgs e)
         {
+            //change the form
             outputLabel.Text = "Nice!!";
             this.Refresh();
             Thread.Sleep(2000);

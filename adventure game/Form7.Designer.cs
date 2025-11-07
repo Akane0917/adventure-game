@@ -28,10 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form7));
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.thxTextBox = new System.Windows.Forms.TextBox();
             this.sayButton = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -46,7 +49,7 @@
             // label2
             // 
             this.label2.Font = new System.Drawing.Font("Segoe Print", 10.2F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(93, 162);
+            this.label2.Location = new System.Drawing.Point(84, 95);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(374, 54);
             this.label2.TabIndex = 1;
@@ -54,7 +57,7 @@
             // 
             // thxTextBox
             // 
-            this.thxTextBox.Location = new System.Drawing.Point(187, 256);
+            this.thxTextBox.Location = new System.Drawing.Point(89, 156);
             this.thxTextBox.Name = "thxTextBox";
             this.thxTextBox.Size = new System.Drawing.Size(100, 22);
             this.thxTextBox.TabIndex = 2;
@@ -63,13 +66,23 @@
             // sayButton
             // 
             this.sayButton.Font = new System.Drawing.Font("Segoe Print", 9F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.sayButton.Location = new System.Drawing.Point(181, 339);
+            this.sayButton.Location = new System.Drawing.Point(301, 139);
             this.sayButton.Name = "sayButton";
             this.sayButton.Size = new System.Drawing.Size(106, 39);
             this.sayButton.TabIndex = 3;
             this.sayButton.Text = "Say";
             this.sayButton.UseVisualStyleBackColor = true;
             this.sayButton.Click += new System.EventHandler(this.sayButton_Click);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(-2, 184);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(598, 280);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 6;
+            this.pictureBox1.TabStop = false;
             // 
             // Form7
             // 
@@ -81,8 +94,10 @@
             this.Controls.Add(this.thxTextBox);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.Controls.Add(this.pictureBox1);
             this.Name = "Form7";
             this.Text = "Form7";
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -94,5 +109,6 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.TextBox thxTextBox;
         private System.Windows.Forms.Button sayButton;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

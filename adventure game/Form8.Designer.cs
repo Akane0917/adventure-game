@@ -36,7 +36,7 @@
             // 
             this.label1.Font = new System.Drawing.Font("Segoe Print", 19.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label1.Location = new System.Drawing.Point(142, 112);
+            this.label1.Location = new System.Drawing.Point(168, 118);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(314, 121);
             this.label1.TabIndex = 0;
